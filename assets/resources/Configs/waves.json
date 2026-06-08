@@ -1,0 +1,66 @@
+{
+  "startingGold": 150,
+  "startingLives": 20,
+  "waves": [
+    {
+      "waveNumber": 1,
+      "announcement": "Wave 1 - Easy",
+      "rewardOnComplete": 50,
+      "timeBeforeNextWave": 3,
+      "spawns": [
+        {
+          "enemyType": "grunt",
+          "count": 8,
+          "intervalSeconds": 1.0,
+          "startDelay": 0
+        }
+      ]
+    },
+    {
+      "waveNumber": 2,
+      "announcement": "Wave 2 - Scouts incoming!",
+      "rewardOnComplete": 75,
+      "timeBeforeNextWave": 20,
+      "spawns": [
+        {
+          "enemyType": "grunt",
+          "count": 6,
+          "intervalSeconds": 0.8,
+          "startDelay": 0
+        },
+        {
+          "enemyType": "fast",
+          "count": 5,
+          "intervalSeconds": 0.5,
+          "startDelay": 6
+        }
+      ]
+    },
+    {
+      "waveNumber": 3,
+      "announcement": "Final Wave - Brace yourself!",
+      "rewardOnComplete": 100,
+      "timeBeforeNextWave": 0,
+      "spawns": [
+        {
+          "enemyType": "grunt",
+          "count": 10,
+          "intervalSeconds": 0.6,
+          "startDelay": 0
+        },
+        {
+          "enemyType": "fast",
+          "count": 8,
+          "intervalSeconds": 0.4,
+          "startDelay": 5
+        },
+        {
+          "enemyType": "tank",
+          "count": 3,
+          "intervalSeconds": 3.0,
+          "startDelay": 10
+        }
+      ]
+    }
+  ]
+}

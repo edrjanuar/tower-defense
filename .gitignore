@@ -1,0 +1,25 @@
+# Cocos Creator
+library/
+local/
+settings/
+temp/
+profiles/
+
+# Build output
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.suo
+
+# Logs
+*.log
+
+# Node (kalau ada)
+node_modules/
